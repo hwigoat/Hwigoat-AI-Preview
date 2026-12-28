@@ -19,7 +19,15 @@ Hwigoat AI는 휘고트 브라우저와 독립적으로 개발 중인 Windows �
 공개 모델을 기반으로 한국어와 업무 해결에 특화된 자체 학습을 진행하고 있습니다. 첫 실제 미세조정 실험을 마쳤으며, 학습 데이터와 평가 범위를 확대하고 경량화와 안정성을 함께 검증 중입니다. 아직 완성된 자체 모델이 아닙니다.
 
 ## FUTURE GLASS
-*최신 개발판의 인터페이스 프리뷰를 준비 중입니다.*
+### 실제 Windows 개발 화면
+
+![Hwigoat AI Future Glass — Chat](assets/future-glass-chat.png)
+
+*Chat 모드 — Future Glass를 적용한 실제 개발판 화면.*
+
+![Hwigoat AI Future Glass — Assistant](assets/future-glass-assistant.png)
+
+*Assistant 모드 — 개인 비서의 작업 환경. 현재 화면은 개발 프리뷰로, 가중치·런타임 및 실제 업무 기능은 정식 배포 준비 중입니다.*
 
 스모크 글래스, 절제된 빛의 반사, Hwigoat의 달 모티프. 하나의 통일된 공간에서 대화와 업무를 이어가는 경험을 설계하고 있습니다.
 
